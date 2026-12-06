@@ -26,10 +26,10 @@ Aplikasi ini terhubung langsung dengan API rekap LMS untuk mengambil daftar perk
 ## 🏗️ Arsitektur & Alur Data
 
 ```text
-┌───────────────────────────────────────┐
-│   API Endpoint (JSON Rekap LMS)       │
-│   [https://edlinkrekap.dhyy.cloud/rekap](https://edlinkrekap.dhyy.cloud/rekap)│
-└───────────────────┬───────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│   API Endpoint (JSON Rekap LMS)                                                 │
+│   [https://edlinkrekap.dhyy.cloud/rekap](https://edlinkrekap.dhyy.cloud/rekap)  │
+└───────────────────┬─────────────────────────────────────────────────────────────┘
                     │ HTTP GET (Async)
                     ▼
 ┌───────────────────────────────────────┐
