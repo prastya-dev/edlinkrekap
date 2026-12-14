@@ -489,10 +489,10 @@ Public Class Form1
         MessageBox.Show("EduTrack Marker v1.0" & vbCrLf &
                         "Studi Kasus: E-Education" & vbCrLf & vbCrLf &
                         "Anggota Kelompok:" & vbCrLf &
-                        "1. Prastya Ardhi R" & vbCrLf &
-                        "2. Anggota 2" & vbCrLf &
-                        "3. Anggota 3" & vbCrLf &
-                        "4. Anggota 4", "Tentang Aplikasi", MessageBoxButtons.OK, MessageBoxIcon.Information)
+                        "1. PRASTYA ARDHI RAMADHAN | 250401010498" & vbCrLf &
+                        "2. DIVA USWATUN HASANAH | 250401010449" & vbCrLf &
+                        "3. SHANANDRA ALIVIA RUSDI | 250401010492" & vbCrLf &
+                        "4. SHERLY DAMAYANTI | 250401010420", "Tentang Aplikasi", MessageBoxButtons.OK, MessageBoxIcon.Information)
     End Sub
 End Class
 
