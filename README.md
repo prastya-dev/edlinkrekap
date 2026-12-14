@@ -136,7 +136,7 @@ Proyek ini mengimplementasikan seluruh komponen antarmuka dan logika pemrograman
 
 Disusun untuk memenuhi Ujian Tengah Semester (UTS) Mata Kuliah **Pemrograman Visual**:
 
-1. **Prastya Ardhi R**
-2. **Anggota 2**
-3. **Anggota 3**
-4. **Anggota 4**
+**DIVA USWATUN HASANAH | 250401010449**
+**PRASTYA ARDHI RAMADHAN | 250401010498**
+**SHANANDRA ALIVIA RUSDI | 250401010492**
+**SHERLY DAMAYANTI | 250401010420**
